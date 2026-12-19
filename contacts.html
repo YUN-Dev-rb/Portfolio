@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacts — NEXO | YUN</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="effects.css" />
+  </head>
+  <body data-page="contacts">
+    <div class="fx-progress" aria-hidden="true"></div>
+    <div class="fx-cursor" aria-hidden="true"></div>
+    <div class="fx-bg" aria-hidden="true">
+      <div class="fx-grid"></div>
+      <div class="fx-orb o1"></div>
+      <div class="fx-orb o2"></div>
+      <div class="fx-scan"></div>
+    </div>
+
+    <aside class="social-rail" id="social-rail" aria-label="Social links"></aside>
+
+    <div class="page-shell">
+      <header class="site-header" id="site-header"></header>
+      <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile menu"></div>
+
+      <main class="container">
+        <section class="page-head fx">
+          <div class="term-prompt">
+            <span class="user">guest@nexo:~$</span>
+            <span class="cmd whoami-type">cat contacts.txt</span>
+            <span class="caret" aria-hidden="true"></span>
+          </div>
+          <h1 class="page-title"><span class="slash">/</span>contacts</h1>
+          <p class="page-subtitle">Get in touch with YUN / NEXO.</p>
+        </section>
+
+        <section class="contacts-grid">
+          <div class="fx">
+            <p class="contacts-copy">
+              Whether you want to talk about Roblox game development, UI/UX design, or building something new together, you can reach me directly using any channel on the right.
+            </p>
+            <div style="margin-top:22px;">
+              <a class="btn" href="mailto:yun.dev.rbx@gmail.com">Send Email &rarr;</a>
+            </div>
+          </div>
+
+          <div class="channels-box fx">
+            <h3 class="channels-title">Contact channels</h3>
+            <div class="channel-list">
+              <button type="button" class="channel-item" data-copy="yun.dev.rbx@gmail.com" data-label="Email">
+                <span class="channel-left">
+                  <span>Email:</span>
+                  <strong class="channel-val" style="color:var(--white);">yun.dev.rbx@gmail.com</strong>
+                </span>
+                <span class="copy-pill">Copy</span>
+              </button>
+              <button type="button" class="channel-item" data-copy="yunoxyl" data-label="Discord">
+                <span class="channel-left">
+                  <span>Discord:</span>
+                  <strong class="channel-val" style="color:var(--white);">yunoxyl</strong>
+                </span>
+                <span class="copy-pill">Copy</span>
+              </button>
+              <a class="channel-item" href="https://github.com/YUN-Dev-rb" target="_blank" rel="noopener noreferrer">
+                <span class="channel-left">
+                  <span>GitHub:</span>
+                  <strong class="channel-val" style="color:var(--white);">https://github.com/YUN-Dev-rb</strong>
+                </span>
+                <span class="copy-pill">Open &rarr;</span>
+              </a>
+              <a class="channel-item" href="https://www.roblox.com/users/profile?username=Neon5646l" target="_blank" rel="noopener noreferrer">
+                <span class="channel-left">
+                  <span>Roblox:</span>
+                  <strong class="channel-val" style="color:var(--white);">Neon5646l</strong>
+                </span>
+                <span class="copy-pill">Open &rarr;</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" id="site-footer"></footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
